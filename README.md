@@ -2,6 +2,10 @@
 
 A Django REST API that estimates fuel stops and fuel cost for road trips in the contiguous United States. It resolves city names offline using U.S. Census data and uses OSRM for road routing. Results include a GeoJSON map and an interactive Leaflet view.
 
+![Fuel Route Planner showing the Chicago to Denver route with three demo fuel stops](docs/images/chicago-denver-demo.png)
+
+*Chicago to Denver with synthetic station data. Basemap © 2026 Esri and its licensors. [Map attribution](https://doc.esri.com/en/arcgis-online/latest/reference/static-maps.html).*
+
 ## Quick start
 
 The repository includes synthetic fuel-station data for the **Chicago, IL → Denver, CO** demo. Station names and prices in that dataset are illustrative.
