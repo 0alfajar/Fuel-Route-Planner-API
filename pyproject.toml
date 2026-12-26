@@ -1,0 +1,20 @@
+[project]
+name = "fuel-route-planner"
+version = "1.0.0"
+description = "Django API that plans a US truck route with the cheapest fuel stops."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+addopts = "-q"
+filterwarnings = ["ignore:No directory at:UserWarning"]  # staticfiles/ only exists after collectstatic
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "DJ", "SIM", "RUF"]
+ignore = ["RUF012"]  # Django class attributes (list_display, Meta.indexes, ...) are idiomatic lists
